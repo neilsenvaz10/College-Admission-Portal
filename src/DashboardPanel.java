@@ -9,10 +9,8 @@ public class DashboardPanel extends JPanel {
     private JLabel welcomeLabel;
     private JLabel statusLabel;
     private JComboBox<String> courseCombo;
-    private MainApplication app;
 
     public DashboardPanel(MainApplication app) {
-        this.app = app;
         setLayout(null);
         setBackground(new Color(240, 248, 255));
 
